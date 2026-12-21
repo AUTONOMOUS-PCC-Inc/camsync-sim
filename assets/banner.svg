@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="camsync sim — mechanics, fab rules, signal integrity and sync timing of the camsync rev B trigger board, computed from its Gerber files.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03060F"/>
+      <stop offset="0.55" stop-color="#071426"/>
+      <stop offset="1" stop-color="#0B1B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#4ADE80"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3E6AE1" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3E6AE1" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .t { font-family: "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "Cascadia Mono", Consolas, "SF Mono", Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="250" rx="10" fill="url(#bg)"/>
+  <ellipse cx="980" cy="128" rx="330" ry="200" fill="url(#glow)"/>
+
+  <!-- 기판 개략도: 정사각 기판, 마운팅 홀 4개, 한 핀에서 커넥터 네 개로 가는 FSYNC -->
+  <rect x="900" y="48" width="160" height="160" rx="6" fill="#3E6AE1" fill-opacity="0.10" stroke="#5B83F0" stroke-opacity="0.6" stroke-width="1.4"/>
+  <g fill="#0B1B33" stroke="#F2F3F5" stroke-width="1.4">
+    <circle cx="912" cy="60" r="4.5"/>
+    <circle cx="1048" cy="60" r="4.5"/>
+    <circle cx="912" cy="196" r="4.5"/>
+    <circle cx="1048" cy="196" r="4.5"/>
+  </g>
+  <!-- ESP32 모듈 -->
+  <rect x="922" y="92" width="30" height="72" rx="3" fill="#0B1B33" stroke="#F2F3F5" stroke-width="1.4"/>
+  <g stroke="#F2F3F5" stroke-opacity="0.55" stroke-width="1">
+    <line x1="928" y1="104" x2="946" y2="104"/>
+    <line x1="928" y1="116" x2="946" y2="116"/>
+    <line x1="928" y1="128" x2="946" y2="128"/>
+    <line x1="928" y1="140" x2="946" y2="140"/>
+    <line x1="928" y1="152" x2="946" y2="152"/>
+  </g>
+  <!-- FSYNC 분기 -->
+  <g fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M952 128 H980"/>
+    <path d="M980 128 V83 H1022" stroke-opacity="0.8"/>
+    <path d="M980 128 V113 H1022" stroke-opacity="0.8"/>
+    <path d="M980 128 V143 H1022" stroke-opacity="0.8"/>
+    <path d="M980 128 V173 H1022" stroke-opacity="0.8"/>
+  </g>
+  <circle cx="980" cy="128" r="3.2" fill="#22D3EE"/>
+  <!-- 카메라 커넥터 -->
+  <g fill="#F2F3F5">
+    <rect x="1022" y="76" width="18" height="14" rx="3"/>
+    <rect x="1022" y="106" width="18" height="14" rx="3"/>
+    <rect x="1022" y="136" width="18" height="14" rx="3"/>
+    <rect x="1022" y="166" width="18" height="14" rx="3"/>
+  </g>
+  <g class="mono" font-size="12" fill="#CDD8EA">
+    <text x="1072" y="87">J3</text>
+    <text x="1072" y="117">J1</text>
+    <text x="1072" y="147">J2</text>
+    <text x="1072" y="177">J4</text>
+    <text x="980" y="36" text-anchor="middle">139.1 mm</text>
+    <text x="980" y="228" text-anchor="middle">FSYNC 10 Hz</text>
+  </g>
+
+  <!-- 제목 -->
+  <rect x="72" y="52" width="4" height="124" rx="2" fill="url(#accent)"/>
+  <text class="t" x="100" y="88" font-size="44" font-weight="700" fill="#F8FAFC" letter-spacing="5">CAMSYNC SIM</text>
+  <text class="t" x="102" y="120" font-size="13" font-weight="600" fill="#22D3EE" letter-spacing="4.5">TRIGGER BOARD REV B · MATLAB / SIMULINK</text>
+  <text class="t" x="102" y="154" font-size="17" font-weight="500" fill="#94A3B8" letter-spacing="0.5">Mechanics, fab rules, signal integrity and sync timing</text>
+  <text class="t" x="102" y="176" font-size="17" font-weight="500" fill="#94A3B8" letter-spacing="0.5">of the camera trigger board, computed from its Gerber files.</text>
+
+  <!-- 태그 -->
+  <g class="mono" font-size="12" fill="#E2E8F0">
+    <g transform="translate(102,198)"><rect width="160" height="26" rx="13" fill="#1E6FD9" fill-opacity="0.16" stroke="#1E6FD9" stroke-opacity="0.45"/><text x="80" y="17.5" text-anchor="middle">Gerber → board.mat</text></g>
+    <g transform="translate(272,198)"><rect width="176" height="26" rx="13" fill="#16A34A" fill-opacity="0.16" stroke="#16A34A" stroke-opacity="0.45"/><text x="88" y="17.5" text-anchor="middle">Simscape · MoM · FEM</text></g>
+    <g transform="translate(458,198)"><rect width="150" height="26" rx="13" fill="#7C3AED" fill-opacity="0.16" stroke="#7C3AED" stroke-opacity="0.45"/><text x="75" y="17.5" text-anchor="middle">six milestones</text></g>
+  </g>
+
+  <rect x="0" y="246" width="1200" height="4" fill="url(#fade)"/>
+</svg>

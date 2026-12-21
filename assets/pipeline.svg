@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-label="단계 흐름 — 거버와 드릴 파일을 M1 이 board.mat 으로 만들고, M2 기구, M3 사양 치수, M4 배선 전기 특성이 그것을 읽는다. M5 타이밍은 M4 의 배선 지연을 쓰고, M6 확장 해석은 M2, M3, M4, M5 의 결과를 쓴다.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1B33"/><stop offset="1" stop-color="#132C52"/></linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#94A3B8"/>
+    </marker>
+    <style>
+      .t { font-family: "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, "Malgun Gothic", sans-serif; }
+      .l { font-size: 14px; font-weight: 600; fill: #F8FAFC; }
+      .d { font-size: 11.5px; fill: #94A3B8; }
+      .a { fill: none; stroke: #94A3B8; stroke-width: 1.4; }
+    </style>
+  </defs>
+  <rect width="1200" height="232" rx="10" fill="url(#bg)"/>
+
+  <!-- 입력 -->
+  <g transform="translate(36,92)">
+    <rect width="160" height="48" rx="10" fill="#0B1B33" stroke="#94A3B8" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+    <text class="t l" x="16" y="21">거버 · 드릴</text>
+    <text class="t d" x="16" y="38">rev B, 읽기 전용</text>
+  </g>
+  <g transform="translate(246,28)">
+    <rect width="180" height="48" rx="10" fill="#0B1B33" stroke="#94A3B8" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+    <text class="t l" x="16" y="21">사이버덱 STEP</text>
+    <text class="t d" x="16" y="38">고체 133개의 외곽 상자 CSV</text>
+  </g>
+
+  <!-- 단계 -->
+  <g transform="translate(246,92)">
+    <rect width="180" height="48" rx="10" fill="#0B1B33" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <text class="t l" x="16" y="21">M1 거버 파서</text>
+    <text class="t d" x="16" y="38">board.mat · 넷리스트 대조</text>
+  </g>
+  <g transform="translate(486,28)">
+    <rect width="200" height="48" rx="10" fill="#0B1B33" stroke="#16A34A" stroke-opacity="0.6"/>
+    <text class="t l" x="16" y="21">M2 기구 · 진동</text>
+    <text class="t d" x="16" y="38">높이 간섭 · 스탠드오프</text>
+  </g>
+  <g transform="translate(486,92)">
+    <rect width="200" height="48" rx="10" fill="#0B1B33" stroke="#16A34A" stroke-opacity="0.6"/>
+    <text class="t l" x="16" y="21">M3 사양 치수</text>
+    <text class="t d" x="16" y="38">커넥터 대조 · 단순화 거버</text>
+  </g>
+  <g transform="translate(486,156)">
+    <rect width="200" height="48" rx="10" fill="#0B1B33" stroke="#16A34A" stroke-opacity="0.6"/>
+    <text class="t l" x="16" y="21">M4 배선 전기 특성</text>
+    <text class="t d" x="16" y="38">Z0 · IR 강하 · 링잉 · 크로스토크</text>
+  </g>
+  <g transform="translate(746,156)">
+    <rect width="190" height="48" rx="10" fill="#0B1B33" stroke="#7C3AED" stroke-opacity="0.6"/>
+    <text class="t l" x="16" y="21">M5 동기 타이밍</text>
+    <text class="t d" x="16" y="38">스큐 몬테카를로 · GPRMC</text>
+  </g>
+  <g transform="translate(996,92)">
+    <rect width="168" height="48" rx="10" fill="#0B1B33" stroke="#1E6FD9" stroke-opacity="0.6"/>
+    <text class="t l" x="16" y="21">M6 확장 해석</text>
+    <text class="t d" x="16" y="38">SPICE · MoM · FEM</text>
+  </g>
+
+  <!-- 화살표 -->
+  <path class="a" d="M196 116 H244" marker-end="url(#arr)"/>
+  <path class="a" d="M426 52 H484" marker-end="url(#arr)"/>
+  <path class="a" d="M426 116 H484" marker-end="url(#arr)"/>
+  <path class="a" d="M456 116 V52" />
+  <path class="a" d="M456 116 V180 H484" marker-end="url(#arr)"/>
+  <path class="a" d="M686 180 H744" marker-end="url(#arr)"/>
+  <path class="a" d="M686 52 H1080 V90" marker-end="url(#arr)"/>
+  <path class="a" d="M686 116 H994" marker-end="url(#arr)"/>
+  <path class="a" d="M936 180 H1080 V142" marker-end="url(#arr)"/>
+</svg>

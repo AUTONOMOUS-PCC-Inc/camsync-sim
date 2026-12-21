@@ -1,0 +1,10 @@
+# Simulink cache and build files
+cache/
+slprj/
+*.slxc
+*.slx.autosave
+*.asv
+
+# Python
+__pycache__/
+*.pyc

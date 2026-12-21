@@ -1,0 +1,5 @@
+scenario,camTopZ,maxTopZ,maxPart,minClearUnderBox,partsUnderBox,camToBoxPlan,clearToTopPlate
+header only,26.6,27.6,J5,41.7,J5,106.15,172.4
+plug 20 mm,33.6,33.6,J1,41.7,J5,106.15,166.4
+plug 25 mm,38.6,38.6,J1,41.7,J5,106.15,161.4
+plug 25 + wire bend,58.6,58.6,J1,41.7,J5,106.15,141.4

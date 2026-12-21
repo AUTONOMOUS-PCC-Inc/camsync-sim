@@ -1,0 +1,5 @@
+candidate,pitch,pinInHole,recommendedHole,bodyLength,bodyDepth,source
+"Phoenix MCV 1,5/8-G-3,5 (1843664)",ok,diag 1.13 + 0.10 = 1.23 mm -> ok,ok (board +0.10 mm),ok,ok,"[ds] MCV 1,5/..-G-3,5 series: pin 0.8 x 0.8, hole 1.2, l 7.25; 8-pos w = 15.4 (4-pos) + 4 x 3.5"
+"same part, as written in fab_spec",ok,diag 1.41 + 0.10 = 1.51 mm -> NO,ok (board +0.00 mm),?,?,"[doc] fab_spec: 1.0 x 1.0 pin, 1.30 recommended"
+"KF2EDGV-3.5-8P (Kefa)",ok,diag NaN + 0.10 = NaN mm -> ?,?,?,?,"datasheet values needed"
+"15EDGVC-3.5-08P",ok,diag NaN + 0.10 = NaN mm -> ?,?,?,?,"datasheet values needed"

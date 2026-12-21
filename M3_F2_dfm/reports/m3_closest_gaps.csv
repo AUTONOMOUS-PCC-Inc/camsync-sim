@@ -1,0 +1,61 @@
+layer,kindA,objA,kindB,objB,gap,limit,overlap
+F_Cu,pad,Q1-1 (GND),pad,Q1-2 (CAM1_QB),0.220000000000002,0.2,0
+F_Cu,pad,Q1-2 (CAM1_QB),pad,Q1-3 (CAM1_L0N),0.220000000000002,0.2,0
+F_Cu,pad,Q4-1 (GND),pad,Q4-2 (CAM4_QB),0.220000000000002,0.2,0
+F_Cu,pad,Q4-2 (CAM4_QB),pad,Q4-3 (CAM4_L0N),0.220000000000002,0.2,0
+F_Cu,pad,Q3-1 (GND),pad,Q3-2 (CAM3_QB),0.220000000000002,0.2,0
+F_Cu,pad,Q3-2 (CAM3_QB),pad,Q3-3 (CAM3_L0N),0.220000000000002,0.2,0
+F_Cu,pad,Q2-1 (GND),pad,Q2-2 (CAM2_QB),0.220000000000002,0.2,0
+F_Cu,pad,Q2-2 (CAM2_QB),pad,Q2-3 (CAM2_L0N),0.220000000000002,0.2,0
+B_Cu,pad,Q1-1 (GND),pad,Q1-2 (CAM1_QB),0.220000000000002,0.2,0
+B_Cu,pad,Q1-2 (CAM1_QB),pad,Q1-3 (CAM1_L0N),0.220000000000002,0.2,0
+B_Cu,pad,Q4-1 (GND),pad,Q4-2 (CAM4_QB),0.220000000000002,0.2,0
+B_Cu,pad,Q4-2 (CAM4_QB),pad,Q4-3 (CAM4_L0N),0.220000000000002,0.2,0
+B_Cu,pad,Q3-1 (GND),pad,Q3-2 (CAM3_QB),0.220000000000002,0.2,0
+B_Cu,pad,Q3-2 (CAM3_QB),pad,Q3-3 (CAM3_L0N),0.220000000000002,0.2,0
+B_Cu,pad,Q2-1 (GND),pad,Q2-2 (CAM2_QB),0.220000000000002,0.2,0
+B_Cu,pad,Q2-2 (CAM2_QB),pad,Q2-3 (CAM2_L0N),0.220000000000002,0.2,0
+F_Cu,via,via (GPRMC_232),track,track 0.25 (PPS_5V),0.224999999999994,0.2,0
+F_Cu,via,via (GPRMC_232),track,track 0.25 (PPS_5V),0.224999999999994,0.2,0
+F_Cu,via,via (+3V3),track,track 0.50 (+5V),0.233883476483183,0.2,0
+F_Cu,via,via (+3V3),track,track 0.50 (+5V),0.233883476483183,0.2,0
+F_Cu,via,via (+3V3),track,track 0.50 (+5V),0.233883476483183,0.2,0
+F_Cu,via,via (CAM1_L1),track,track 0.50 (+3V3),0.233883476483183,0.2,0
+F_Cu,via,via (+3V3),track,track 0.50 (+5V),0.252243756441267,0.2,0
+F_Cu,via,via (+3V3),track,track 0.50 (+5V),0.252243756441267,0.2,0
+F_Cu,via,via (GPRMC_TTL),track,track 0.50 (+5V),0.252243756441271,0.2,0
+F_Cu,via,via (GPRMC_TTL),track,track 0.50 (+5V),0.252243756441271,0.2,0
+F_Cu,via,via (GPRMC_TTL),track,track 0.50 (+5V),0.349999999999994,0.2,0
+F_Cu,via,via (GPRMC_TTL),track,track 0.50 (+5V),0.349999999999994,0.2,0
+F_Cu,via,via (CAM4_L1),track,track 0.50 (+5V),0.349999999999994,0.2,0
+F_Cu,via,via (PPS_5V),track,track 0.50 (+5V),0.349999999999994,0.2,0
+F_Cu,via,via (PPS_5V),track,track 0.50 (+5V),0.349999999999994,0.2,0
+F_Cu,via,via (CAM1_L1),track,track 0.50 (+5V),0.350000000000001,0.2,0
+F_Cu,via,via (CAM1_L1),track,track 0.50 (+5V),0.350000000000001,0.2,0
+F_Cu,via,via (CAM1_L1),track,track 0.50 (+5V),0.350000000000001,0.2,0
+F_Cu,via,via (CAM4_L1),track,track 0.50 (+3V3),0.350000000000001,0.2,0
+F_Cu,via,via (CAM3_L1),track,track 0.50 (+5V),0.350000000000001,0.2,0
+F_Cu,via,via (CAM3_L1),track,track 0.50 (+5V),0.350000000000001,0.2,0
+F_Cu,via,via (CAM3_L1),track,track 0.50 (+5V),0.350000000000001,0.2,0
+F_Cu,via,via (CAM3_L1),track,track 0.25 (CAM4_L1),0.358883476483184,0.2,0
+F_Cu,via,via (MAX_VN),track,track 0.25 (GPRMC_TTL),0.358883476483184,0.2,0
+F_Cu,via,via (MAX_VN),track,track 0.25 (GPRMC_TTL),0.358883476483184,0.2,0
+F_Cu,track,track 0.50 (+5V),track,track 0.50 (+3V3),0.38388347648318,0.2,0
+F_Cu,track,track 0.50 (+5V),track,track 0.50 (+3V3),0.38388347648318,0.2,0
+F_Cu,track,track 0.50 (+5V),track,track 0.50 (+3V3),0.38388347648318,0.2,0
+F_Cu,track,track 0.50 (+5V),track,track 0.50 (+3V3),0.401388433145856,0.2,0
+F_Cu,track,track 0.50 (+5V),track,track 0.50 (+3V3),0.401388433145856,0.2,0
+F_Cu,via,via (CAM2_L1),track,track 0.50 (+5V),0.41066017177982,0.2,0
+F_Cu,via,via (GPRMC_TTL),track,track 0.50 (+5V),0.41066017177982,0.2,0
+B_Cu,pad,U3-1 (+3V3),track,track 0.25 (CAM3_L1),0.441021541423997,0.2,0
+B_Cu,pad,U3-1 (+3V3),track,track 0.25 (CAM3_L1),0.441021541423997,0.2,0
+F_Cu,via,via (GPRMC_TTL),track,track 0.50 (+5V),0.469408786537091,0.2,0
+B_Cu,pad,U3-1 (+3V3),track,track 0.25 (CAM3_L1),0.472505230102631,0.2,0
+F_Cu,track,track 0.25 (PPS_5V),track,track 0.25 (GPRMC_232),0.5,0.2,0
+F_Cu,track,track 0.25 (PPS_5V),track,track 0.25 (GPRMC_232),0.5,0.2,0
+F_Cu,track,track 0.25 (CAM4_L1),region,pour (GND),0.500498173356235,0.5,0
+B_Cu,track,track 0.25 (CAM2_L1),region,pour (GND),0.500498173356235,0.5,0
+B_Cu,track,track 0.25 (CAM2_L1),region,pour (GND),0.500498173356235,0.5,0
+B_Cu,track,track 0.25 (CAM2_L1),region,pour (GND),0.500498173356235,0.5,0
+B_Cu,track,track 0.25 (CAM2_L1),region,pour (GND),0.500498173356235,0.5,0
+B_Cu,track,track 0.25 (CAM2_L1),region,pour (GND),0.500498173356235,0.5,0
